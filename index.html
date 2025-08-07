@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geospatial Sentiment Analysis - Urban Water Scarcity Detection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style1.css">
+
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">💧</span>
+                <span class="logo-text">AquaSense</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#hashtag-search" class="nav-link">Hashtag Search</a></li>
+                <li><a href="#location-selector" class="nav-link">Location Selector</a></li>
+                <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+                <li><a href="#complaint-form" class="nav-link">Complaint Form</a></li>
+                <li><a href="#team" class="nav-link">Team</a></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1 class="hero-title">Geospatial Sentiment Analysis</h1>
+                <p class="hero-tagline">Detecting Urban Water Scarcity Through Social Media Intelligence</p>
+                <div class="hero-description">
+                    <p>Leveraging advanced sentiment analysis and geospatial mapping to identify, monitor, and visualize water crisis patterns in urban environments through real-time social media data.</p>
+                </div>
+                <a href="#hashtag-search" class="cta-button">Explore Platform</a>
+            </div>
+        </div>
+        <div class="hero-animation">
+            <div class="wave wave1"></div>
+            <div class="wave wave2"></div>
+            <div class="wave wave3"></div>
+        </div>
+    </section>
+
+    <!-- Hashtag Search Section -->
+    <section id="hashtag-search" class="section">
+        <div class="container">
+            <h2 class="section-title">Hashtag Search & Sentiment Analysis</h2>
+            <p class="section-subtitle">Search and analyze water-related hashtags to understand public sentiment</p>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" placeholder="Enter hashtag (e.g., #NoWater, #WaterCrisis)" class="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+            </div>
+
+            <div class="sentiment-results">
+                <div class="sentiment-card positive">
+                    <div class="card-header">
+                        <div class="sentiment-icon">😊</div>
+                        <h3>Positive Sentiment</h3>
+                    </div>
+                    <p class="sentiment-count">1,247</p>
+                    <p class="sentiment-label">posts analyzed</p>
+                    <div class="sentiment-tags">
+                        <span class="tag">#WaterConservation</span>
+                        <span class="tag">#CleanWater</span>
+                        <span class="tag">#WaterSaved</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 32%"></div>
+                    </div>
+                </div>
+
+                <div class="sentiment-card negative">
+                    <div class="card-header">
+                        <div class="sentiment-icon">😟</div>
+                        <h3>Negative Sentiment</h3>
+                    </div>
+                    <p class="sentiment-count">3,892</p>
+                    <p class="sentiment-label">posts analyzed</p>
+                    <div class="sentiment-tags">
+                        <span class="tag">#NoWater</span>
+                        <span class="tag">#WaterCrisis</span>
+                        <span class="tag">#DroughtEmergency</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 68%"></div>
+                    </div>
+                </div>
+
+                <div class="sentiment-card neutral">
+                    <div class="card-header">
+                        <div class="sentiment-icon">😐</div>
+                        <h3>Neutral Sentiment</h3>
+                    </div>
+                    <p class="sentiment-count">2,156</p>
+                    <p class="sentiment-label">posts analyzed</p>
+                    <div class="sentiment-tags">
+                        <span class="tag">#WaterUpdate</span>
+                        <span class="tag">#WaterNews</span>
+                        <span class="tag">#WaterPolicy</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 45%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Selector Section -->
+    <section id="location-selector" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Geographic Location Selector</h2>
+            <p class="section-subtitle">Select urban areas to analyze water scarcity patterns</p>
+            
+            <div class="location-container">
+                <div class="location-selector">
+                    <div class="dropdown-wrapper">
+                        <select class="location-select">
+                            <option value="">Select a city...</option>
+                            <option value="mumbai">Mumbai, India</option>
+                            <option value="capetown">Cape Town, South Africa</option>
+                            <option value="chennai">Chennai, India</option>
+                            <option value="saopaulo">São Paulo, Brazil</option>
+                            <option value="jakarta">Jakarta, Indonesia</option>
+                            <option value="dhaka">Dhaka, Bangladesh</option>
+                            <option value="nairobi">Nairobi, Kenya</option>
+                            <option value="mexico">Mexico City, Mexico</option>
+                        </select>
+                        <div class="dropdown-icon">🌐</div>
+                    </div>
+                </div>
+                
+                <div class="location-info">
+                    <div class="location-card">
+                        <div class="location-header">
+                            <h3>📍 Selected Region</h3>
+                            <div class="water-droplet"></div>
+                        </div>
+                        <div class="location-details">
+                            <div class="detail-row">
+                                <span class="detail-label">City:</span>
+                                <span class="detail-value">Mumbai, India</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Population:</span>
+                                <span class="detail-value">12.4 million</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Water Stress Level:</span>
+                                <span class="detail-value stress-high">High</span>
+                            </div>
+                            <div class="detail-row">
+                                <span class="detail-label">Last Updated:</span>
+                                <span class="detail-value">2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="location-stats">
+                            <div class="stat-item">
+                                <div class="stat-icon">📊</div>
+                                <div class="stat-text">
+                                    <p>Sentiment Score</p>
+                                    <p class="stat-value">-2.4</p>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon">📱</div>
+                                <div class="stat-text">
+                                    <p>Active Reports</p>
+                                    <p class="stat-value">156</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="section">
+        <div class="container">
+            <h2 class="section-title">Real-Time Dashboard</h2>
+            <p class="section-subtitle">Monitor water scarcity metrics and sentiment trends</p>
+            
+            <div class="dashboard-grid">
+                <div class="stat-card positive-stat">
+                    <div class="stat-icon">👍</div>
+                    <div class="stat-content">
+                        <h3>Positive Sentiments</h3>
+                        <p class="stat-number">12,456</p>
+                        <span class="stat-change positive">+12% from last week</span>
+                    </div>
+                    <div class="stat-chart">
+                        <div class="chart-bar" style="height: 60%"></div>
+                        <div class="chart-bar" style="height: 80%"></div>
+                        <div class="chart-bar" style="height: 40%"></div>
+                        <div class="chart-bar" style="height: 90%"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card negative-stat">
+                    <div class="stat-icon">👎</div>
+                    <div class="stat-content">
+                        <h3>Negative Sentiments</h3>
+                        <p class="stat-number">38,924</p>
+                        <span class="stat-change negative">+23% from last week</span>
+                    </div>
+                    <div class="stat-chart">
+                        <div class="chart-bar" style="height: 70%"></div>
+                        <div class="chart-bar" style="height: 85%"></div>
+                        <div class="chart-bar" style="height: 60%"></div>
+                        <div class="chart-bar" style="height: 95%"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card scarcity-stat">
+                    <div class="stat-icon">🏜️</div>
+                    <div class="stat-content">
+                        <h3>Areas Reporting Scarcity</h3>
+                        <p class="stat-number">247</p>
+                        <span class="stat-change negative">+15% from last week</span>
+                    </div>
+                    <div class="stat-chart">
+                        <div class="chart-bar" style="height: 45%"></div>
+                        <div class="chart-bar" style="height: 65%"></div>
+                        <div class="chart-bar" style="height: 55%"></div>
+                        <div class="chart-bar" style="height: 75%"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card resolved-stat">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-content">
+                        <h3>Resolved Complaints</h3>
+                        <p class="stat-number">1,892</p>
+                        <span class="stat-change positive">+8% from last week</span>
+                    </div>
+                    <div class="stat-chart">
+                        <div class="chart-bar" style="height: 50%"></div>
+                        <div class="chart-bar" style="height: 70%"></div>
+                        <div class="chart-bar" style="height: 45%"></div>
+                        <div class="chart-bar" style="height: 80%"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card monitoring-stat">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-content">
+                        <h3>Cities Monitored</h3>
+                        <p class="stat-number">156</p>
+                        <span class="stat-change positive">+3 new cities</span>
+                    </div>
+                    <div class="stat-chart">
+                        <div class="chart-bar" style="height: 30%"></div>
+                        <div class="chart-bar" style="height: 50%"></div>
+                        <div class="chart-bar" style="height: 40%"></div>
+                        <div class="chart-bar" style="height: 60%"></div>
+                    </div>
+                </div>
+
+                <div class="stat-card alert-stat">
+                    <div class="stat-icon">⚠️</div>
+                    <div class="stat-content">
+                        <h3>Active Alerts</h3>
+                        <p class="stat-number">34</p>
+                        <span class="stat-change positive">-7 from yesterday</span>
+                    </div>
+                    <div class="stat-chart">
+                        <div class="chart-bar" style="height: 80%"></div>
+                        <div class="chart-bar" style="height: 60%"></div>
+                        <div class="chart-bar" style="height: 45%"></div>
+                        <div class="chart-bar" style="height: 35%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Complaint Form Section -->
+    <section id="complaint-form" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Water Scarcity Complaint Form</h2>
+            <p class="section-subtitle">Report water issues in your area to help us track and address problems</p>
+            
+            <div class="form-container">
+                <form class="complaint-form">
+                    <div class="form-header">
+                        <div class="form-icon">📝</div>
+                        <h3>Submit Your Report</h3>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="location">Location/Address</label>
+                        <input type="text" id="location" name="location" placeholder="Street, City, State" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="issue-type">Issue Type</label>
+                        <select id="issue-type" name="issue-type" required>
+                            <option value="">Select issue type...</option>
+                            <option value="no-water">No Water Supply</option>
+                            <option value="poor-quality">Poor Water Quality</option>
+                            <option value="intermittent">Intermittent Supply</option>
+                            <option value="low-pressure">Low Water Pressure</option>
+                            <option value="contaminated">Contaminated Water</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Issue Description</label>
+                        <textarea id="description" name="description" rows="5" placeholder="Please provide detailed information about the water issue..." required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Severity Level</label>
+                        <div class="severity-options">
+                            <label class="severity-option">
+                                <input type="radio" name="severity" value="low">
+                                <span class="severity-label low">Low</span>
+                            </label>
+                            <label class="severity-option">
+                                <input type="radio" name="severity" value="medium" checked>
+                                <span class="severity-label medium">Medium</span>
+                            </label>
+                            <label class="severity-option">
+                                <input type="radio" name="severity" value="high">
+                                <span class="severity-label high">High</span>
+                            </label>
+                            <label class="severity-option">
+                                <input type="radio" name="severity" value="critical">
+                                <span class="severity-label critical">Critical</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <span>Submit Complaint</span>
+                        <div class="btn-ripple"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="section">
+        <div class="container">
+            <h2 class="section-title">Research Team</h2>
+            <p class="section-subtitle">Meet the experts behind the Geospatial Sentiment Analysis project</p>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-avatar">👨‍💼</div>
+                    <div class="member-info">
+                        <h3>Dr. Sarah Johnson</h3>
+                        <p class="member-role">Lead Data Scientist</p>
+                        <p class="member-bio">Specializes in geospatial analysis and machine learning for urban water management systems.</p>
+                        <div class="member-expertise">
+                            <span class="expertise-tag">Machine Learning</span>
+                            <span class="expertise-tag">GIS</span>
+                            <span class="expertise-tag">Python</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar">👩‍💻</div>
+                    <div class="member-info">
+                        <h3>Prof. Michael Chen</h3>
+                        <p class="member-role">AI Research Director</p>
+                        <p class="member-bio">Expert in natural language processing and sentiment analysis for social media data.</p>
+                        <div class="member-expertise">
+                            <span class="expertise-tag">NLP</span>
+                            <span class="expertise-tag">Deep Learning</span>
+                            <span class="expertise-tag">TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar">👨‍🔬</div>
+                    <div class="member-info">
+                        <h3>Dr. Aisha Patel</h3>
+                        <p class="member-role">Urban Planning Specialist</p>
+                        <p class="member-bio">Focuses on sustainable water management and smart city infrastructure development.</p>
+                        <div class="member-expertise">
+                            <span class="expertise-tag">Urban Planning</span>
+                            <span class="expertise-tag">Sustainability</span>
+                            <span class="expertise-tag">Policy</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-avatar">👩‍🎓</div>
+                    <div class="member-info">
+                        <h3>Emily Rodriguez</h3>
+                        <p class="member-role">GIS Developer</p>
+                        <p class="member-bio">Develops mapping solutions and visualization tools for water scarcity monitoring.</p>
+                        <div class="member-expertise">
+                            <span class="expertise-tag">JavaScript</span>
+                            <span class="expertise-tag">Mapbox</span>
+                            <span class="expertise-tag">D3.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>💧 AquaSense</h3>
+                    <p>Advanced geospatial sentiment analysis for urban water scarcity detection and monitoring.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📧</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📱</a>
+                        <a href="#" class="social-link">💼</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Project Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://github.com/aquasense/geospatial-sentiment" target="_blank">🔗 GitHub Repository</a></li>
+                        <li><a href="https://sdgs.un.org/goals/goal6" target="_blank">🎯 UN SDG 6: Clean Water</a></li>
+                        <li><a href="#" target="_blank">📚 Research Papers</a></li>
+                        <li><a href="#" target="_blank">📊 Open Datasets</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Institution</h4>
+                    <p><strong>Massachusetts Institute of Technology</strong></p>
+                    <p>Department of Urban Studies and Planning</p>
+                    <p>Water Innovation Lab</p>
+                    <div class="institution-logo">🏫</div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="contact-info">
+                        <p>📧 aquasense@mit.edu</p>
+                        <p>📞 +1 (617) 253-1000</p>
+                        <p>📍 Cambridge, MA 02139</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-waves">
+                    <div class="wave-footer wave1"></div>
+                    <div class="wave-footer wave2"></div>
+                </div>
+                <p>&copy; 2024 AquaSense - Geospatial Sentiment Analysis Project. All rights reserved.</p>
+                <p>Supporting UN Sustainable Development Goal 6: Clean Water and Sanitation</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
